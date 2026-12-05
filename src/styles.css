@@ -54,6 +54,7 @@
 .delete-project-button { display: flex; align-items: center; gap: 7px; color: #ed8997; background: transparent; font-size: 11px; }
 .delete-project-button:hover { color: #ffabb6; }
 .modal-danger span { color: #736b79; font-size: 9px; }
+.mobile-order { display: none; }
 
 @media (min-width: 761px) and (max-width: 1050px) {
   .app-shell { grid-template-columns: 190px minmax(0, 1fr); }
@@ -75,4 +76,19 @@
 @media (max-width: 760px) {
   .song-play { width: 32px; height: 32px; }
   .row-delete { width: 32px; height: 32px; margin-right: 0; }
+  .mobile-order { display: flex; flex-direction: column; gap: 2px; }
+  .mobile-order button { display: grid; place-items: center; width: 26px; height: 21px; padding: 0; color: #9186a1; background: #241d2d; border-radius: 4px; }
+  .mobile-order button:disabled { opacity: .25; }
+  .mobile-order button:not(:disabled):active { color: var(--purple); background: #34254c; }
+  .song-row { gap: 7px; min-height: 70px; }
+  .song-row .drag-handle { display: none; }
+  .song-play { width: 31px; height: 31px; }
+  .song-index { width: 15px; font-size: 9px; }
+  .song-info { min-width: 0; padding-right: 2px; }
+  .song-info strong { font-size: 12px; }
+  .tempo-control { gap: 4px; padding-right: 0; }
+  .tempo-control button { width: 27px; height: 30px; }
+  .tempo-control div { min-width: 35px; }
+  .tempo-control strong { font-size: 12px; }
+  .tempo-control small { font-size: 7px; }
 }
